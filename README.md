@@ -40,18 +40,27 @@ Easy navigation for users
 # 🛠️ Tech Stack
 
 Django	- Backend framework
+
 Python	- Programming language
+
 HTML - Structure
+
 CSS	- Styling
+
 SQLite -	Database
 
 # Usage
 
-1.Register a new account
-2.Login to the application
-3.Browse grocery products
-4.Add items to cart
-5.Manage cart (add/remove/update)
+1.Register a new account  
+
+2.Login to the application  
+
+3.Browse grocery products  
+
+4.Add items to cart  
+
+5.Manage cart (add/remove/update)  
+
 6.Place order
 
 # 🗄️ Database Models (Overview)
